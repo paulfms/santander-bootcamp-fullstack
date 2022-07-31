@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundamentos - Align Self</title>
+
+    <style>
+        .flex-container{
+            max-width: 350px;
+            border: 1px solid black;
+            margin-bottom: 10px;
+            display: flex;
+        }
+        .align-container {
+            align-items: center;
+
+        }
+        .item {
+            background-color: brown;
+            color: white;
+            font-size: 24px;
+            text-align: center;
+            margin: 5px;
+        }
+        .center {
+            align-self: center;
+        }
+        .start {
+            align-self: flex-start;
+        }
+        .end {
+            align-self: flex-end;
+        }
+        .baseLine {
+            align-self: baseline;
+        }
+        .stretch{
+            align-self: stretch;
+        }
+        .auto {
+            align-self: auto;
+        }
+        .direction{
+            flex-direction: column;
+        }
+    </style>
+</head>
+<body>
+    <h1>Row</h1>
+    <section class="flex-container align-container">
+        <div class="item auto">AA</div>
+        <div class="item auto">BB</div>
+        <div class="item auto">lorem ipsum dolor alip dubti</div>
+        <div class="item auto">DD</div>
+    </section>
+    <section class="flex-container">
+        <div class="item center">AA</div>
+        <div class="item start">BB</div>
+        <div class="item stretch">lorem ipsum dolor alip dubti therefore always go ahead</div>
+        <div class="item end">DD</div>
+    </section>
+    <section class="flex-container">
+        <div class="item center">AA</div>
+        <div class="item start">BB</div>
+        <div class="item end">DD</div>
+        <div class="item stretch">lorem ipsum dolor alip dubti therefore always go ahead forward</div>
+    </section>
+
+    <h1>Column</h1>
+    <section class="flex-container align-container direction">
+        <div class="item auto">AA</div>
+        <div class="item auto">BB</div>
+        <div class="item auto">lorem ipsum dolor alip dubti</div>
+        <div class="item auto">DD</div>
+    </section>
+    <section class="flex-container direction">
+        <div class="item center">AA</div>
+        <div class="item start">BB</div>
+        <div class="item stretch">lorem ipsum dolor alip dubti therefore always go ahead</div>
+        <div class="item end">DD</div>
+    </section>
+    <section class="flex-container direction">
+        <div class="item center">AA</div>
+        <div class="item start">BB</div>
+        <div class="item end">DD</div>
+        <div class="item stretch">lorem ipsum dolor alip dubti therefore always go ahead forward</div>
+    </section>
+</body>
+</html>
