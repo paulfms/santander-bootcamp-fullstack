@@ -1,10 +1,13 @@
-# Oi, tudo bem? Chegou aqui através do curso, certo? 🙃
+# 📸 Instagram Login Page (Clone)
 
-Esse é o repositório da nossa aula de Flexbox, na qual vamos fazer a interface de login do Instagram! 
+Desafio da DIO com o propósito de clonar a página de login do instagram utilizando HTML, CSS e os fundamentos de estilização como flex box, container, wrapper, etc..
 
-### Os requisitos são:
+## 🖥️ Desktop Preview (1400x900)
+![image](https://user-images.githubusercontent.com/15272145/182228700-1fcbccd9-bec9-4594-8bc2-8cfdb17bd13d.png)
 
-* [HTML básico](https://www.w3schools.com/html/)
-* [CSS básico](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
+## 📱 Mobile Preview (450x900)
+![image](https://user-images.githubusercontent.com/15272145/182228890-f604621a-3fca-4b98-b425-5eacdb09f25b.png)
 
-## 🚀 Let's code! 🚀
+## 🎉 Agradecimentos
+
+Créditos para a instrutora Gabriela do curso de CSS e HTML na plataforma da DIO, orientadora do projeto Instagram Clone p/ a entrega do desafio do Bootcamp Santander fullstack 2022. Obrigado pela aula épica com explicações claras e objetivas!
