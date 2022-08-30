@@ -1,6 +1,6 @@
 # 📸 Instagram Login Page (Clone)
 
-Desafio da DIO com o propósito de clonar a página de login do instagram utilizando HTML, CSS e os fundamentos de estilização como flex box, container, wrapper, etc..
+Desafio da DIO com o propósito de clonar a página de login do instagram utilizando HTML, CSS e os fundamentos de estilização como flex box, container, wrapper e também foi aplicado a responsividade para desktop e mobile, melhorando a visualização entre dispositivos.
 
 Projeto em produção: https://instalanding.vercel.app/
 
