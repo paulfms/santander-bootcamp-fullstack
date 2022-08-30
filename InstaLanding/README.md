@@ -2,6 +2,8 @@
 
 Desafio da DIO com o propósito de clonar a página de login do instagram utilizando HTML, CSS e os fundamentos de estilização como flex box, container, wrapper, etc..
 
+Projeto em produção: https://instalanding.vercel.app/
+
 ## 🖥️ Desktop Preview (1400x900)
 ![image](https://user-images.githubusercontent.com/15272145/182228700-1fcbccd9-bec9-4594-8bc2-8cfdb17bd13d.png)
 
